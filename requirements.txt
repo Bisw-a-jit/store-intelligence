@@ -1,0 +1,17 @@
+﻿ultralytics
+supervision
+opencv-python
+numpy
+pandas
+shapely
+redis
+fastapi
+uvicorn
+streamlit
+plotly
+scikit-learn
+pydantic
+python-dotenv
+openpyxl
+scipy
+streamlit-autorefresh
